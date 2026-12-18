@@ -1,0 +1,12 @@
+#pyhon
+backend/venv/
+__pycache__/
+*.pyc
+.env
+
+#Angular / Node 
+frontend/node_modules/
+frontend/dist/
+
+#macOs
+.DS_Store
