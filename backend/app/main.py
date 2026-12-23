@@ -1,9 +1,11 @@
 from fastapi import FastAPI, Depends
+from app.routers import services
 from sqlalchemy.orm import Session
 from sqlalchemy import text
 from app.core.database import get_db
 
 app = FastAPI(title="MedellinBarber API", version="1.0.0")
+app.include_router(services.router)
 
 @app.get("/")
 def read_root():
